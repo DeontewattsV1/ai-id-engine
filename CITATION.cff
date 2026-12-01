@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and preserve attribution to documented contributors."
+title: "AI ID Engine"
+type: software
+authors:
+  - family-names: "Watts"
+    given-names: "Deonté O'dell"
+    orcid: "https://orcid.org/0009-0005-8586-3650"
+    affiliation: "GoodShyt Group Inc."
+repository-code: "https://github.com/DeontewattsV1/ai-id-engine"
+license: MIT
